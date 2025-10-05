@@ -46,7 +46,7 @@ I love transforming complex logic into **clean, maintainable, and scalable archi
 
 | 🧩 Project | Description | ⚙️ Tech |
 |------------|--------------|---------|
-| [**Code Annotation Tool**](#) | Web tool for data collection used in Code Readability research | Spring Boot, React, PostgreSQL, Docker |
+| [**Code Annotation Tool**](https://github.com/ductnguyen12/code-annotation) | Web tool for data collection used in Code Readability research | Spring Boot, React, PostgreSQL, Docker |
 
 ---
 
